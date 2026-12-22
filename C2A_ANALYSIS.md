@@ -4,11 +4,11 @@ Analysis of the public runs in `observeai/c2a-bench-runs` (7 builders, 6 stages,
 
 ```bash
 pip install pandas matplotlib huggingface_hub
-python analyze_c2a.py      # leaderboard, per-stage pass rates, tickets almost everyone fails
-python analyze_c2a_2.py    # failure modes, "Filed again" share
-python analyze_c2a_3.py    # handoff tickets, regressions on unchanged rules
-python analyze_c2a_4.py    # what agents wrote on handoff tickets (API calls)
-python analyze_c2a_5.py    # what the benchmark says handoff tickets must end with
+python c2a/analyze_c2a.py      # leaderboard, per-stage pass rates, tickets almost everyone fails
+python c2a/analyze_c2a_2.py    # failure modes, "Filed again" share
+python c2a/analyze_c2a_3.py    # handoff tickets, regressions on unchanged rules
+python c2a/analyze_c2a_4.py    # what agents wrote on handoff tickets (API calls)
+python c2a/analyze_c2a_5.py    # what the benchmark says handoff tickets must end with
 ```
 
 My pooled pass rates match the published Redwood leaderboard (80, 78, 78, 76, 72, 70, 60%).

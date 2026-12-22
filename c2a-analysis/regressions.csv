@@ -1,0 +1,6 @@
+from_stage,to_stage,tickets_tracked,pass_then_fail
+0,1,154,2
+1,2,105,9
+2,3,91,6
+3,4,91,13
+4,5,77,9
