@@ -1,9 +1,6 @@
 # owi-drift
 
-**OpenWeightIndex provider and quantization drift auditor.** The same open-weight model can behave
-differently depending on which provider serves it: precision (BF16, FP8, INT4), chat template,
-tool-call parsing and sampling code all vary. A router slug hides that. owi-drift pins each endpoint,
-runs 15 deterministic agentic tasks, and reports pass rates, latency and **true cost per successful task**.
+A small deterministic CLI that runs one open-weight model through pinned OpenRouter providers on 15 agentic tasks (JSON tool actions, unified-diff patches, constraint retention) and reports pass rate, latency and cost per passing task. It has only been run on free models so far (example below), and it does not test providers' native tool-calling.
 
 <!-- owi:start -->
 | Provider | Quant | Pass | Tool schema | Tool exact | Valid diff | Constraint | TTFT ms | Latency s | Cost $ | True $/pass | Failure penalty | API errors |
