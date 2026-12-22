@@ -8,9 +8,9 @@ runs 15 deterministic agentic tasks, and reports pass rates, latency and **true 
 <!-- owi:start -->
 | Provider | Quant | Pass | Tool schema | Tool exact | Valid diff | Constraint | TTFT ms | Latency s | Cost $ | True $/pass | Failure penalty | API errors |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| _not yet run_ | | | | | | | | | | | | |
+| free-router | mixed | 80.0% | 100.0% | 100.0% | 60.0% | 80.0% | 1158 | 46.01 | 0.000000 | 0.000000 | +25.0% | 0 |
 <!-- owi:end -->
-
+Example run: one free model, 1 run per task. This checks the pipeline and says nothing about provider drift.
 ## Setup
 
 ```bash
